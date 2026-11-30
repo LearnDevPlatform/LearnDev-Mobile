@@ -1,0 +1,37 @@
+# dependências
+node_modules/
+
+# variáveis de ambiente (NUNCA versionar)
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+# cópias baixadas do .env do Web (podem conter tokens da Vercel)
+env.download
+*.download
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# build nativo
+android/
+ios/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# sistema / editor
+.DS_Store
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.idea/
+.vscode/

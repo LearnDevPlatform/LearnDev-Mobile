@@ -1,0 +1,28 @@
+// Paleta de cores do aplicativo (as mesmas do LearnDev Web)
+export const Cores = {
+    fundo: '#F8FAFC',
+    superficie: '#FFFFFF',
+    superficieSuave: '#F1F5F9',
+    texto: '#0F172A',
+    textoSuave: '#475569',
+    textoDiscreto: '#94A3B8',
+    borda: '#E2E8F0',
+    bordaForte: '#CBD5E1',
+    primaria: '#2563EB',
+    primariaForte: '#1D4ED8',
+    primariaSuave: '#EFF6FF',
+    sobrePrimaria: '#FFFFFF',
+    sucesso: '#16A34A',
+    sucessoSuave: '#F0FDF4',
+    textoSucesso: '#15803D',
+    perigo: '#DC2626',
+    perigoSuave: '#FEF2F2',
+    textoPerigo: '#B91C1C',
+    aviso: '#D97706',
+    avisoSuave: '#FFFBEB',
+    textoAviso: '#B45309',
+    destaque: '#8B5CF6',
+    destaqueSuave: '#F5F3FF',
+    realce: '#FACC15',
+    sobreposicao: '#0F172A73', // Opacidade de 45%
+}
